@@ -22,6 +22,9 @@ A full-stack app that shows when electricity in each Great Britain region is gre
 ### [A Computational Model of Human Decision Making](https://github.com/Liqem/ECM3401-Moral-Machine) (dissertation)
 A calibrated logistic regression trained on 40M+ Moral Machine judgements (71.7% accuracy against a 54.1% baseline, expected calibration error 0.002), compared against local LLMs, plus a between-subjects study of whether showing model predictions shifts people's choices. Python, scikit-learn, DuckDB and Streamlit, with unit tests and bootstrap, ablation and GEE analysis. Raw participant data is deliberately not published.
 
+### [Genetic algorithm for bin packing](https://github.com/Liqem/genetic-algorithm-bin-packing)
+A genetic algorithm written from scratch in pure Python, with tournament selection, uniform crossover and elitism, a command-line interface, tests and CI, and a parameter study over population size, tournament size and mutation rate.
+
 ### [Project Euler](https://github.com/Liqem/Project-Euler)
 Python solutions to problems 1 to 25 that I solved, rewritten as a tested package with CI after I outgrew my first attempts.
 
