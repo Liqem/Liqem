@@ -19,7 +19,7 @@ I like building things end to end and then measuring whether they work: tests, C
 ### [Carbon-Aware Energy](https://github.com/Liqem/carbon-aware-energy)
 A full-stack app that shows when electricity in each Great Britain region is greenest, recommends the best time to run an appliance or charge an EV, and measures how accurate the carbon forecasts were. C# and .NET 10, Angular and SQL Server, with 202 automated tests, about 95% coverage, and Lighthouse accessibility of 100 on every page. Every decision is recorded in an architecture decision record.
 
-### [A Computational Model of Human Decision Making](https://github.com/Liqem/ECM3401-Moral-Machine) (dissertation)
+### [A Computational Model of Human Decision Making](https://github.com/Liqem/moral-machine-calibrated-model) (dissertation)
 A calibrated logistic regression trained on 40M+ Moral Machine judgements (71.7% accuracy against a 54.1% baseline, expected calibration error 0.002), compared against local LLMs, plus a between-subjects study of whether showing model predictions shifts people's choices. Python, scikit-learn, DuckDB and Streamlit, with unit tests and bootstrap, ablation and GEE analysis. Raw participant data is deliberately not published.
 
 ### [Genetic algorithm for bin packing](https://github.com/Liqem/genetic-algorithm-bin-packing)
